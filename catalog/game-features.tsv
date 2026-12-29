@@ -82,7 +82,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01002B901FA74000	PICROSS S Doraemon & F Characters edition	yes	0.2.3		custom		Untested		shaders	
 01002C0008E52000	Tales of Vesperia: Definitive Edition	yes	0.2.3		custom	3	Supported		shaders	Adreno 830 (turnip)
 01002C000B552000	Taiko no Tatsujin: Drum 'n' Fun!	yes	0.2.3		custom		Supported		shaders	Adreno 735 (turnip)
-01002C9022770000	Trails in the Sky 1st Chapter	yes	0.2.3		custom		Supported	d16-pass-end	shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm)
+01002C9022770000	Trails in the Sky 1st Chapter	yes	0.2.3		custom		Supported	d16-pass-end	shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 735 (qualcomm)
 01002CD00A51C000	Baba Is You	yes	0.2.3		custom		Untested		shaders	
 01002CE017D26000	Picross S8	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002D4007AE0000	Mega Man Legacy Collection	yes	0.2.3		custom		Untested		shaders	

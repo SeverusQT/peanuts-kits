@@ -513,7 +513,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Tomodachi Life: Living the Dream | `010051F0207B2000` | Released | 0.2.3 | - | - | Supported | - | aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 710 (turnip) |
 | Tools Up! Ultimate Edition | `010075001CDAA000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Toy Story 3 Complete Edition | `01001DC025BC4000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| Trails in the Sky 1st Chapter | `01002C9022770000` | Released | 0.2.3 | - | - | Supported | d16-pass-end | shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm) |
+| Trails in the Sky 1st Chapter | `01002C9022770000` | Released | 0.2.3 | - | - | Supported | d16-pass-end | shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 735 (qualcomm) |
 | Trails in the Sky 1st Chapter (Asia) | `01001E9023920000` | Released | 0.2.3 | - | 1 | Experimental | d16-pass-end | shaders | Adreno 750 (turnip) |
 | Trails in the Sky 2nd Chapter | `01007A2027548000` | Released | 0.2.3 | - | - | Supported | d16-pass-end | options, recommend, shaders | Adreno 650 (turnip), Adreno 650 (qualcomm), Adreno 740 |
 | Trails in the Sky 2nd Chapter (Asia) | `0100E8B028B54000` | Released | 0.2.3 | - | 1 | Experimental | d16-pass-end | shaders | Adreno 750 (turnip) |

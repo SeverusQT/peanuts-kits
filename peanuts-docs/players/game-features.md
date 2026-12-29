@@ -214,7 +214,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | INSIDE | `0100D2D009028000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.0.3: Supported | - | shaders | Adreno 720 (qualcomm), Adreno 720 (turnip) |
 | Iron Meat | `0100367012A7E000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Is This Seat Taken? | `0100B1F023E08000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
-| It Takes Two | `010092A0172E4000` | Released | 0.2.3 | - | 3 | Supported | - | fps, shaders | Adreno 830 (turnip) |
+| It Takes Two | `010092A0172E4000` | Released | 0.2.3 | - | 3 | Supported | - | fps, shaders | Adreno 830 (turnip), Adreno 740 (turnip) |
 | Japanese Rural Life Adventure | `0100ECB027316000` | Released | 0.2.3 | - | 1 | Supported | - | fps, shaders | Adreno 830 (qualcomm), Adreno 830 (turnip) |
 | K-Pop Rising - Dream to Shine | `0100C9302832C000` | Released | 0.2.3 | - | - | Supported | - | recommend, fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Katamari Damacy REROLL | `0100D7000C2C6000` | Released | 0.2.3 | - | - | Supported | patches | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |

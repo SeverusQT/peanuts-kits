@@ -310,7 +310,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010090C022978003	Kingdom Hearts II Final Mix	yes	0.3.0	kit.guest_vulkan	custom		Supported			Adreno 740 (qualcomm), Adreno 740 (turnip)
 010090C022978004	Kingdom Hearts Birth by Sleep Final Mix	yes	0.3.0	kit.guest_vulkan	custom		Supported			Adreno 750 (qualcomm)
 010091B022A8A000	PAW Patrol Dino World	yes	0.2.3		ue5	3	Supported		recommend,fps,shaders	Adreno 740 (turnip)
-010092A0172E4000	It Takes Two	yes	0.2.3		ue4	3	Supported		fps,shaders	Adreno 830 (turnip)
+010092A0172E4000	It Takes Two	yes	0.2.3		ue4	3	Supported		fps,shaders	Adreno 830 (turnip), Adreno 740 (turnip)
 010092B0091D0000	Team Sonic Racing	yes	0.2.3		custom		Supported		shaders	Adreno 619 (turnip)
 01009320084A4000	SteamWorld Dig	yes	0.2.3		custom		Untested		shaders	
 010093801237C000	Metroid Dread	yes	0.2.3		custom		2.1.0: Supported, 1.0.0: Experimental	patches	fps,aspect,shaders	Adreno 740 (turnip), Adreno 830 (turnip), Adreno 830 (qualcomm)

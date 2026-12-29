@@ -525,7 +525,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Ultra Kaiju Monster Rancher | `01008E0019388000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
 | ULTRA STREET FIGHTER II: The Final Challengers | `01007330027EE000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | UNDER NIGHT IN-BIRTH Exe:Late[cl-r] | `010038C00EC34000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| UNDER NIGHT IN-BIRTH II Sys:Celes | `0100BD401D18A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| UNDER NIGHT IN-BIRTH II Sys:Celes | `0100BD401D18A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Unicorn Overlord | `010069401ADB8000` | Released | 0.2.3 | - | - | Supported | - | aspect, shaders, prewarm | Adreno 740 (turnip) |
 | Unicorn Overlord (Asia) | `010054B01AD92000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip), Adreno 730 (turnip) |
 | Unpacking | `0100701015846000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |

@@ -532,7 +532,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Ultra Kaiju Monster Rancher | `01008E0019388000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008E0019388000) | No |  |
 | ULTRA STREET FIGHTER II: The Final Challengers | `01007330027EE000` | 1.1.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007330027EE000) | No |  |
 | UNDER NIGHT IN-BIRTH Exe:Late[cl-r] | `010038C00EC34000` | 1.0.3 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010038C00EC34000) | No |  |
-| UNDER NIGHT IN-BIRTH II Sys:Celes | `0100BD401D18A000` | 1.42 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BD401D18A000) | No |  |
+| UNDER NIGHT IN-BIRTH II Sys:Celes | `0100BD401D18A000` | 1.42 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BD401D18A000) | No |  |
 | Unicorn Overlord | `010069401ADB8000` | 1.05 | Supported | [1.1.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010069401ADB8000) | No |  |
 | Unicorn Overlord (Asia) | `010054B01AD92000` | 1.05 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010054B01AD92000) | No |  |
 | Unpacking | `0100701015846000` | 2.01 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100701015846000) | No |  |

@@ -397,7 +397,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100BC300CB48000	FINAL FANTASY X/X-2 HD Remaster	yes	0.2.3		custom		Supported		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 0100BC60099FE000	Iconoclasts	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100BD400DC52000	Spiritfarer	yes	0.2.3		unity		Verified		shaders	Adreno 735 (qualcomm), Adreno 735 (turnip)
-0100BD401D18A000	UNDER NIGHT IN-BIRTH II Sys:Celes	yes	0.2.3		custom		Untested		shaders	
+0100BD401D18A000	UNDER NIGHT IN-BIRTH II Sys:Celes	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip)
 0100BD9004AB6000	Kingdom: New Lands	yes	0.2.3		custom		Untested		shaders	
 0100BDE00862A000	Mario Tennis Aces	yes	0.2.3		custom		Supported		online-play,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100BDF0197C8000	Once Upon a Katamari	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
